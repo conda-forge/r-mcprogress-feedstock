@@ -3,7 +3,7 @@
 
 package:
   name: r-mcprogress
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2d8259d0ea92526af0bac421b92a5770059c1876d6190a83f859f4c2b5482fac
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
